@@ -1,0 +1,153 @@
+{
+  "taskIdx": "8",
+  "taskName": "find-plant",
+  "variationIdx": "140",
+  "taskDescription": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the blue box in the bedroom.",
+  "simplifications": "",
+  "history": [
+    {
+      "action": "look around",
+      "observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)",
+      "score": "0.0",
+      "isCompleted": "false",
+      "freelook": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "look around",
+      "observation": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)",
+      "score": "0.0",
+      "isCompleted": "false",
+      "freelook": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "go to greenhouse",
+      "observation": "No known action matches that input.",
+      "score": "0.0",
+      "isCompleted": "false",
+      "freelook": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "go to hallway",
+      "observation": "The door is not open.",
+      "score": "0.0",
+      "isCompleted": "false",
+      "freelook": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "open door",
+      "observation": "The door is now open.",
+      "score": "0.08333333333333333",
+      "isCompleted": "false",
+      "freelook": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "go to hallway",
+      "observation": "You move to the hallway.",
+      "score": "0.16666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the living room. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta couch. On the couch is: a white pillow.\n\ta desk. On the desk is: a drawer.\n\ta drawing\nYou also see:\n\tA door to the hallway (that is open)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "go to greenhouse",
+      "observation": "The door is not open.",
+      "score": "0.16666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "open door",
+      "observation": "Ambiguous request: Please enter the number for the action you intended (or blank to cancel):\n0:\topen door between art studio and hallway\n1:\topen door between bedroom and hallway\n2:\topen door between kitchen and hallway\n3:\topen door between living room and hallway\n4:\topen door between greenhouse and hallway\n5:\topen door between workshop and hallway\n",
+      "score": "0.16666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "4",
+      "observation": "The door is now open.",
+      "score": "0.16666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "go to greenhouse",
+      "observation": "You move to the greenhouse.",
+      "score": "0.16666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is open)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "look around",
+      "observation": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta flower pot 2 (containing nothing)\n\ta flower pot 4 (containing nothing)\n\ta flower pot 5 (containing a peach tree in the reproducing stage, soil)\n\ta flower pot 7 (containing a apple tree in the reproducing stage, soil)\n\ta flower pot 8 (containing a avocado tree in the reproducing stage, soil)\n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      "score": "0.16666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta flower pot 2 (containing nothing)\n\ta flower pot 4 (containing nothing)\n\ta flower pot 5 (containing a peach tree in the reproducing stage, soil)\n\ta flower pot 7 (containing a apple tree in the reproducing stage, soil)\n\ta flower pot 8 (containing a avocado tree in the reproducing stage, soil)\n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "focus on peach tree",
+      "observation": "You focus on the peach tree.",
+      "score": "0.6666666666666666",
+      "isCompleted": "false",
+      "freelook": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta flower pot 2 (containing nothing)\n\ta flower pot 4 (containing nothing)\n\ta flower pot 5 (containing a peach tree in the reproducing stage, soil)\n\ta flower pot 7 (containing a apple tree in the reproducing stage, soil)\n\ta flower pot 8 (containing a avocado tree in the reproducing stage, soil)\n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "pick up peach tree",
+      "observation": "You move the peach tree to the inventory.",
+      "score": "0.75",
+      "isCompleted": "false",
+      "freelook": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta flower pot 2 (containing nothing)\n\ta flower pot 4 (containing nothing)\n\ta flower pot 5 (containing a peach tree in the reproducing stage, soil)\n\ta flower pot 7 (containing a apple tree in the reproducing stage, soil)\n\ta flower pot 8 (containing a avocado tree in the reproducing stage, soil)\n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n"
+    },
+    {
+      "action": "go to hallway",
+      "observation": "You move to the hallway.",
+      "score": "0.75",
+      "isCompleted": "false",
+      "freelook": "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta flower pot 2 (containing nothing)\n\ta flower pot 4 (containing nothing)\n\ta flower pot 5 (containing soil)\n\ta flower pot 7 (containing a apple tree in the reproducing stage, soil)\n\ta flower pot 8 (containing a avocado tree in the reproducing stage, soil)\n\ta jug (containing nothing)\n\ta shovel\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n\ta peach tree in the reproducing stage\n"
+    },
+    {
+      "action": "open door",
+      "observation": "Ambiguous request: Please enter the number for the action you intended (or blank to cancel):\n0:\topen door between art studio and hallway\n1:\topen door between bedroom and hallway\n2:\topen door between kitchen and hallway\n3:\topen door between living room and hallway\n4:\topen door between greenhouse and hallway\n5:\topen door between workshop and hallway\n",
+      "score": "0.75",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is open)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n\ta peach tree in the reproducing stage (that looks unwell)\n"
+    },
+    {
+      "action": "1",
+      "observation": "The door is now open.",
+      "score": "0.75",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is open)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n\ta peach tree in the reproducing stage (that looks unwell)\n"
+    },
+    {
+      "action": "go to bedroom",
+      "observation": "You move to the bedroom.",
+      "score": "0.8333333333333333",
+      "isCompleted": "false",
+      "freelook": "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is open)\n\tA door to the greenhouse (that is open)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is open)\n\tA door to the workshop (that is closed)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n\ta peach tree in the reproducing stage (that looks unwell)\n"
+    },
+    {
+      "action": "move peach tree to blue box",
+      "observation": "You move the peach tree to the blue box.",
+      "score": "1.0",
+      "isCompleted": "true",
+      "freelook": "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow..\n\ta blue box (containing nothing)\n\ta book shelf (containing A book (Beowulf) titled Beowulf by Beowulf poet)\n\ta closet. The closet door is closed. \n\ta painting\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the hallway (that is open)\n",
+      "inventory": "In your inventory, you see:\n\tan orange\n\ta peach tree in the reproducing stage (that looks unwell)\n"
+    }
+  ]
+}
